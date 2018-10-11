@@ -10,13 +10,15 @@ Välja bättre färger och göra mer merch.
 
 
 #### 04/10 - 2018
-vad gick bra?
+* vad gick bra?
+
 Vi har gjort en basic layout med tre olika sidor.
 
-vad hade vi för problem?
+* vad hade vi för problem?
+
 att centrera en youtube video på sidan.
 
-vad ska vi göra nästa gång?
+* vad ska vi göra nästa gång?
 * lägga till mer bilder
 * göra allt snyggare
 * lägga till wiki faktan
