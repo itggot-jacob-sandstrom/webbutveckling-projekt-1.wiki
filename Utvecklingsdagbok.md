@@ -1,3 +1,14 @@
+#### 11/10 - 2018
+Vad gick bra? 
+Bra flyt. Vi fick mycket gjort.
+
+vad hade vi för problem?
+Att länka till ett annat element på ett fungerande sätt.
+
+vad ska vi göra nästa gång?
+Välja bättre färger och göra mer merch.
+
+
 #### 04/10 - 2018
 vad gick bra?
 Vi har gjort en basic layout med tre olika sidor.
