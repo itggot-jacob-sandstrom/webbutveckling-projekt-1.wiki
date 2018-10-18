@@ -1,3 +1,10 @@
+#### 18/10 - -2018
+vad gick bra? allt. VI blev klara
+
+Vad hade vi för problem? padding på video.
+
+nästa gång? förbättra
+
 #### 11/10 - 2018
 Vad gick bra? 
 Bra flyt. Vi fick mycket gjort.
